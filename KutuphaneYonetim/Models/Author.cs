@@ -1,14 +1,10 @@
 ﻿namespace KutuphaneYonetim.Models
 {
-    public class Author
+    public class Author : BaseEntity
     {
-        public int Id { get; set; }
-        public string FirstName { get; set; } = String.Empty;
-
-        public string LastName { get; set; } = String.Empty;
-
-        public string?  Biography { get; set; }
-
+        public string FirstName { get; set; } = string.Empty;
+        public string LastName { get; set; } = string.Empty;
+        public string? Biography { get; set; }
         public ICollection<Book> Books { get; set; } = new List<Book>();
     }
 }
